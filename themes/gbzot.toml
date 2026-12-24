@@ -1,0 +1,62 @@
+# Author: Gabriel Bazzotti <gabriel.bazzotti@suse.com>
+# Version 0.0.1
+
+inherits = "base16_default"
+
+"ui.background" = { bg = "black", fg = "white"}
+"ui.cursor" = { fg = "green_bright", modifiers = ["reversed"] }
+"ui.gutter" = { bg = "gray_dark" }
+"ui.linenr" = { fg = "white", bg = "gray_dark" }
+"ui.popup" = { modifiers = ["reversed"] }
+"ui.linenr.selected" = { fg = "white", bg = "black", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "blue_dark" }
+"ui.menu" = { fg = "black", bg = "gray_light"}
+"ui.menu.selected" = { fg = "white", bg = "black", modifiers = ["bold"]}
+"ui.statusline" = { fg = "black", bg = "gray_light" }
+"ui.statusline.inactive" = { fg = "black", bg = "white" }
+
+# Syntax
+"string" = "white"
+"variable.other.member" = "yellow_bright"
+"variable" = "white"
+"comment" = "white"
+"function" = { fg = "blue_bright", modifiers = ["bold"]}
+"constructor" = "blue_bright"
+"special" = "blue_bright"
+"keyword" = "white"
+"label" = "magenta_bright"
+"namespace" = "blue_bright"
+"ui.selection" = { fg = "black", bg = "blue_bright" }
+"ui.selection.primary" = { fg = "black", bg = "red_dark" }
+
+# Git
+"diff.plus" = "green_bright"
+"diff.delta" = "yellow_bright"
+"diff.minus" = "red_dark"
+
+#Markup
+"markup.heading" = "yellow_bright"
+"markup.list" = "red_dark"
+"markup.bold" = { fg = "yellow_bright", modifiers = ["bold"] }
+"markup.italic" = { fg = "magenta_bright", modifiers = ["italic"] }
+"markup.link.url" = { fg = "yellow_bright", modifiers = ["underlined"] }
+"markup.link.text" = "red_bright"
+"markup.quote" = "blue_bright"
+"markup.raw" = "green_bright"
+
+
+[palette]
+white = "#ffffff"
+black = "#191919"
+gray = "#A4A4A4"
+gray_light = "#D9D9DB"
+gray_dark = "#393939"
+red_dark = "#E40027"
+red_bright = "#1D15FF"
+yellow_bright = "#FFEB82"
+green_bright = "#27E400"
+magenta_bright = "#C200E4"
+blue_dark = "#0027E4"
+blue_bright = "#8295FF"
+borland_blue = "#1E1EB1"
+
