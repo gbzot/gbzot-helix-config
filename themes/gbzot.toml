@@ -14,20 +14,23 @@ inherits = "base16_default"
 "ui.menu.selected" = { fg = "white", bg = "black", modifiers = ["bold"]}
 "ui.statusline" = { fg = "black", bg = "gray_light" }
 "ui.statusline.inactive" = { fg = "black", bg = "white" }
+"ui.cursor.match" = { fg = "black", bg = "green_bright", modifiers = ["bold", "underlined"] }
+
 
 # Syntax
 "string" = "white"
 "variable.other.member" = "yellow_bright"
 "variable" = "white"
-"comment" = "white"
+"comment" = "gray"
 "function" = { fg = "blue_bright", modifiers = ["bold"]}
 "constructor" = "blue_bright"
 "special" = "blue_bright"
 "keyword" = "white"
 "label" = "magenta_bright"
 "namespace" = "blue_bright"
+"constant.character.escape" = "green_bright"
 "ui.selection" = { fg = "black", bg = "blue_bright" }
-"ui.selection.primary" = { fg = "black", bg = "red_dark" }
+"ui.selection.primary" = { fg = "white", bg = "red_dark" }
 
 # Git
 "diff.plus" = "green_bright"
@@ -44,6 +47,7 @@ inherits = "base16_default"
 "markup.quote" = "blue_bright"
 "markup.raw" = "green_bright"
 
+"info" = "blue_bright"
 
 [palette]
 white = "#ffffff"
