@@ -1,0 +1,23 @@
+theme = "gbzot"
+
+[editor]
+line-number = "relative"
+cursorline = true
+
+
+[editor.cursor-shape]
+normal = "bar"
+insert = "bar"
+select = "bar"
+
+[editor.gutters]
+# Remove the "spacer" elements to tighten the layout
+layout = ["diagnostics", "line-numbers", "diff"]
+
+[editor.gutters.line-numbers]
+# Reduce from the default of 3 down to 1 (expands automatically for 10+ or 100+ lines)
+min-width = 1
+
+[keys.normal]
+C-down = "@5j"
+C-up = "@5k"

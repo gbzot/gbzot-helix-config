@@ -1,0 +1,15 @@
+[legacy]
+menu-accelerator-enabled=false
+theme-variant='dark'
+
+[legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+audible-bell=false
+background-color='rgb(25,25,25)'
+bold-is-bright=true
+cursor-shape='ibeam'
+font='Liberation Mono 12'
+foreground-color='rgb(255,255,255)'
+palette=['rgb(0,0,0)', 'rgb(228,0,39)', 'rgb(38,228,0)', 'rgb(255,235,130)', 'rgb(0,38,228)', 'rgb(194,0,228)', 'rgb(0,38,228)', 'rgb(229,229,229)', 'rgb(127,127,127)', 'rgb(228,0,39)', 'rgb(38,228,0)', 'rgb(255,235,130)', 'rgb(130,149,255)', 'rgb(194,0,228)', 'rgb(130,149,255)', 'rgb(255,255,255)']
+use-system-font=false
+use-theme-colors=false
+visible-name='gbzot'
